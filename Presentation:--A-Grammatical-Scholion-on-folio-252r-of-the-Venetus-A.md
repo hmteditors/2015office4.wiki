@@ -60,7 +60,7 @@ We have a [dotted diple.][diple]
 - How does the scribe deal with his sources?
 - A thoughtful editorial decision by a scribe engaged with his text
 
-
+![corrected ν][correction]
 
 [folio252r]:http://www.homermultitext.org/hmt-digital/facs?urn=urn%3Acite%3Ahmt%3AmsA.252r
 
@@ -75,3 +75,5 @@ We have a [dotted diple.][diple]
 [scholionportion2]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.6096,0.3387,0.1973,0.062&WID=9000&CVT=JPEG
 
 [diple]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.179,0.2066,0.023,0.0158&WID=9000&CVT=JPEG
+
+[correction]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.7364,0.3658,0.0668,0.0163&WID=9000&CVT=JPEG
