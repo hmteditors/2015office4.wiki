@@ -45,7 +45,7 @@ Reference: [Iliad 19.26][ref]
 
 ---
 
-> The diple [appears] because in the [lines] of Zenodotus ἐγγείνωνται is written with [just] an iota, but it ought to [be written] with an epsilon; for it is [equivalent to] ἐγγεννήσωσιν, [as in] οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι αὐτὸς, which is [equivalent to] γεννήσεις.
+> The diple [appears] because in the [lines] of Zenodotus ἐγγείνωνται is written with [just] an iota, but it ought to [be written] with an epsilon [as well]; for it is [equivalent to] ἐγγεννήσωσιν [from γεννάω], [as in] οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι αὐτὸς, which is [equivalent to] γεννήσεις.
 
 ##Drawing from Different Sources
 We have a [dotted diple.][diple]
