@@ -2,7 +2,7 @@
 
 #A Grammatical Scholion on folio 252r of the Venetus A
 
-Elias Eells, James Piper, Jen Facendola
+Elias Eells, James Piper, Jennifer Facendola
 
 ---
 
