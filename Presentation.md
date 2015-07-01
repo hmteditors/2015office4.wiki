@@ -4,7 +4,7 @@
 
 Our page is [252r.][folio252r]
 
-We are discussing the [first scholion on the page.][firstscholion] 
+We are discussing the [first main scholion on the page.][firstscholion] 
 
 ![first scholion on the page.][firstscholion] 
 
@@ -18,7 +18,7 @@ Reference: [Iliad 19.26][ref]
 
 ##Scholion Translation
 
-> 'εὐλας' like 'αυλας', for 'ευλή' is like 'αὐλή' because feminine nouns of a single gender ending in 'λη' with a dipthong in the penultimate syllable are given an acute accent, if they should not have a meaning of combination, as in 'οὐλὴν μὲν πρῶτον'. As with 'αὐλή', 'ἀπειλή', and 'ὠτειλή', thus it is also with 'ευλή';  
+> εὐλας like αυλας, for ευλή is like αὐλή because feminine nouns of a single gender ending in -λη with a diphthong in the penultimate syllable are given an acute accent, if they should not have a meaning of combination, as in οὐλὴν μὲν πρῶτον. As with αὐλή, 'ἀπειλή, and ὠτειλή, thus it is also with ευλή;  
 
 ##Drawing from Different Sources
 We have a [dotted diple.][diple]
@@ -28,7 +28,6 @@ We have a [dotted diple.][diple]
 ##Final Thoughts
 > "Markup is not a substitute for reading."
 
-The passages that Erbse points to are neither made explicit nor implicit by the scholiast. It is not our job to create an edition that suggests that metadata is included in the text. We represent what is on the page and can only take steps to make it clear that the text refers to 'αὐλή' not within the context of what it means, but exclusively as a morphological form.
 
 [folio252r]:http://www.homermultitext.org/hmt-digital/facs?urn=urn%3Acite%3Ahmt%3AmsA.252r
 
