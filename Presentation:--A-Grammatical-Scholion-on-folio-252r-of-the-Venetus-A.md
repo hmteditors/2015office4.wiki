@@ -64,10 +64,10 @@ We have a [dotted diple.][diple]
 
 [folio252r]:http://www.homermultitext.org/hmt-digital/facs?urn=urn%3Acite%3Ahmt%3AmsA.252r
 
-[firstscholion]:http://www.homermultitext.org/hmt-digital/ict.html?urn=urn:cite:hmt:vaimg.VA252RN-0423@0.606,0.2081,0.225,0.1961
+[firstscholion]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.607,0.2089,0.213,0.1931&WID=9000&CVT=JPEG
 
-[lemma]:http://www.homermultitext.org/hmt-digital/ict.html?urn=urn:cite:hmt:vaimg.VA252RN-0423@0.177,0.2029,0.203,0.0263
+[lemma]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.604,0.2111,0.13,0.024&WID=9000&CVT=JPEG
 
-[ref]:http://www.homermultitext.org/hmt-digital/ict.html?urn=urn:cite:hmt:vaimg.VA252RN-0423@0.194,0.2006,0.383,0.0346
+[ref]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.18,0.2059,0.405,0.0301&WID=9000&CVT=JPEG
 
-[diple]:http://www.homermultitext.org/hmt-digital/ict.html?urn=urn:cite:hmt:vaimg.VA252RN-0423@0.172,0.2066,0.029,0.0203
+[diple]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.179,0.2066,0.023,0.0158&WID=9000&CVT=JPEG
