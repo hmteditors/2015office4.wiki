@@ -41,7 +41,7 @@ Reference: [Iliad 19.26][ref]
 
 ---
 
-> However as in ἑτέρῃ δ' ἔχεν ούλας, I mean the one used for grains, is written with a grave because it is monogendered in contrast to the also monogendered ουλή with an acute. I have added "if they should not have a meaning of combination" on account of δείλη being accented gravely, because δείλη does have a sense of combination, for it is formed from ἐνδεῖν (to lack) and έιλῃ (sunlight) to δέιλη (missing sunlight - afternoon into night) it is excluded from the rule.
+> However as in ἑτέρῃ δ' ἔχεν ούλας, I mean the one used for grains, is probably written with a grave because it is monogendered in contrast to the also monogendered ουλή with an acute. I have added "if they should not have a compounded form" on account of δείλη being accented gravely, because δείλη does have a sense of combination, for it is formed from ἐνδεῖν έιλῃ (to lack sunlight) to δέιλη (missing sunlight - afternoon into night) it is excluded from the rule.
 
 ---
 
