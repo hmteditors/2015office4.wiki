@@ -26,11 +26,11 @@ Reference: [Iliad 19.26][ref]
 
 ---
 
-τὸ μέντοι <q>ἑτέρῃ δ' ἔχεν ούλας</q> λέγω δὲ ἐπι τῶν κριθῶν ἵσως βεβαρυτόνηνται μονογενὲς ὅν προςμονογενὲς ὀξυνόμενον τὸ <q>ουλή</q>· προσέθηκα δὲ <q>εἰ μὴ ἔχοι ἔννοιαν συνθέσεως</q> δια τὸ <q>δείλη</q> βαρυνόμενον· ἐτυμολογεῖται γὰρ παρα <q>τὸ ἐνδεῖν τῇ έλῃ</q> <q>δεέιλη</q>· 
+> τὸ μέντοι <q>ἑτέρῃ δ' ἔχεν ούλας</q> λέγω δὲ ἐπι τῶν κριθῶν ἵσως βεβαρυτόνηνται μονογενὲς ὅν προςμονογενὲς ὀξυνόμενον τὸ <q>ουλή</q>· προσέθηκα δὲ <q>εἰ μὴ ἔχοι ἔννοιαν συνθέσεως</q> δια τὸ <q>δείλη</q> βαρυνόμενον· ἐτυμολογεῖται γὰρ παρα <q>τὸ ἐνδεῖν τῇ έλῃ</q> <q>δεέιλη</q>· 
 
 ---
 
-ἡ διπλη δέ ὅτι ἐν τοῖς <persName n="urn:cite:hmt:pers.pers15">Ζηνοδοτου</persName> <q>ἐγγείνωνται</q> δια τοῦ <rs type="waw">ϊ</rs> γέγραπται δεῖ δὲ σὺν τῷ <rs type="waw">ε</rs> · ἔστι γὰρ <w>ἐγγε<add>ν</add>νήσωσιν</w> <cit> <ref type="urn">urn:cts:greekLit:tlg0012.tlg002.20.202</ref> <q>οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι <choice> <sic>αὐτός</sic> <corr>αὐτὸς</corr> </choice></q> </cit> ὅ ἐστι <q>γεννήσεις</q>.
+> ἡ διπλη δέ ὅτι ἐν τοῖς <persName n="urn:cite:hmt:pers.pers15">Ζηνοδοτου</persName> <q>ἐγγείνωνται</q> δια τοῦ <rs type="waw">ϊ</rs> γέγραπται δεῖ δὲ σὺν τῷ <rs type="waw">ε</rs> · ἔστι γὰρ <w>ἐγγε<add>ν</add>νήσωσιν</w> <cit> <ref type="urn">urn:cts:greekLit:tlg0012.tlg002.20.202</ref> <q>οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι <choice> <sic>αὐτός</sic> <corr>αὐτὸς</corr> </choice></q> </cit> ὅ ἐστι <q>γεννήσεις</q>.
 
 
 ---
@@ -41,11 +41,11 @@ Reference: [Iliad 19.26][ref]
 
 ---
 
-However as in ἑτέρῃ δ' ἔχεν ούλας, I mean the one used for grains, is written with a grave because it is monogendered in contrast to the also monogendered ουλή with an acute. I have added "if they should not have a meaning of combination" on account of δείλη being accented gravely, because δείλη does have a sense of combination, for it is formed from ἐνδεῖν (to lack) and έιλῃ (sunlight) to δέιλη (missing sunlight - afternoon into night) it is excluded from the rule.
+> However as in ἑτέρῃ δ' ἔχεν ούλας, I mean the one used for grains, is written with a grave because it is monogendered in contrast to the also monogendered ουλή with an acute. I have added "if they should not have a meaning of combination" on account of δείλη being accented gravely, because δείλη does have a sense of combination, for it is formed from ἐνδεῖν (to lack) and έιλῃ (sunlight) to δέιλη (missing sunlight - afternoon into night) it is excluded from the rule.
 
 ---
 
-The diple [appears] because in the [lines] of Zenodotus ἐγγείνωνται is written with [just] an iota, but it ought to [be written] with an epsilon; for it is [equivalent to] ἐγγεννήσωσιν, [as in] οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι αὐτὸς, which is [equivalent to] γεννήσεις.
+> The diple [appears] because in the [lines] of Zenodotus ἐγγείνωνται is written with [just] an iota, but it ought to [be written] with an epsilon; for it is [equivalent to] ἐγγεννήσωσιν, [as in] οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι αὐτὸς, which is [equivalent to] γεννήσεις.
 
 ##Drawing from Different Sources
 We have a [dotted diple.][diple]
