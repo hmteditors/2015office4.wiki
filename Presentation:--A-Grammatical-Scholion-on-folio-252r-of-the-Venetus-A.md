@@ -20,6 +20,8 @@ Reference: [Iliad 19.26][ref]
 
 > εὐλας like αυλας, for ευλή is like αὐλή because feminine nouns of a single gender ending in -λη with a diphthong in the penultimate syllable are given an acute accent, if they should not have a meaning of combination, as in οὐλὴν μὲν πρῶτον. As with αὐλή, 'ἀπειλή, and ὠτειλή, thus it is also with ευλή;  
 
+The diple [appears] because in the [lines] of Zenodotus ἐγγείνωνται is written with an iota, but it ought to [be written] with [just] an epsilon; for it is means ἐγγεννήσωσιν, [as in] οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι αὐτὸς, which is γεννήσεις.
+
 ##Drawing from Different Sources
 We have a [dotted diple.][diple]
 
