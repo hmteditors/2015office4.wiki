@@ -45,7 +45,7 @@ However as in ἑτέρῃ δ' ἔχεν ούλας, I mean the one used for gr
 
 ---
 
-The diple [appears] because in the [lines] of Zenodotus ἐγγείνωνται is written with an iota, but it ought to [be written] with [just] an epsilon; for it is means ἐγγεννήσωσιν, [as in] οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι αὐτὸς, which is γεννήσεις.
+The diple [appears] because in the [lines] of Zenodotus ἐγγείνωνται is written with [just] an iota, but it ought to [be written] with an epsilon; for it is [equivalent to] ἐγγεννήσωσιν, [as in] οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι αὐτὸς, which is [equivalent to] γεννήσεις.
 
 ##Drawing from Different Sources
 We have a [dotted diple.][diple]
