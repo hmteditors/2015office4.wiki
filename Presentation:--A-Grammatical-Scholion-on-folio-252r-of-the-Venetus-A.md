@@ -37,7 +37,7 @@ Reference: [Iliad 19.26][ref]
 
 ##Scholion Translation
 
-> εὐλας like αυλας, for ευλή is like αὐλή because feminine nouns of a single gender ending in -λη with a diphthong in the penultimate syllable are given an acute accent, if they should not have a meaning of combination, as in οὐλὴν μὲν πρῶτον. As with αὐλή, 'ἀπειλή, and ὠτειλή, thus it is also with ευλή. 
+> εὐλας like αυλας, for ευλή is like αὐλή because feminine nouns of a single gender ending in -λη with a diphthong in the penultimate syllable are given an acute accent, if they should not have a compounded form, as in οὐλὴν μὲν πρῶτον. As with αὐλή, 'ἀπειλή, and ὠτειλή, thus it is also with ευλή. 
 
 ---
 
@@ -69,5 +69,9 @@ We have a [dotted diple.][diple]
 [lemma]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.604,0.2111,0.13,0.024&WID=9000&CVT=JPEG
 
 [ref]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.18,0.2059,0.405,0.0301&WID=9000&CVT=JPEG
+
+[scholionportion1]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.6129,0.2111,0.2113,0.1433&WID=9000&CVT=JPEG
+
+[scholionportion2]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.6096,0.3387,0.1973,0.062&WID=9000&CVT=JPEG
 
 [diple]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA252RN-0423.tif&RGN=0.179,0.2066,0.023,0.0158&WID=9000&CVT=JPEG
