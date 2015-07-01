@@ -57,7 +57,7 @@ We have a [dotted diple.][diple]
 
 ##Final Thoughts
 
-- 
+- How does the scribe deal with his sources?
 - A thoughtful editorial decision by a scribe engaged with his text
 
 
