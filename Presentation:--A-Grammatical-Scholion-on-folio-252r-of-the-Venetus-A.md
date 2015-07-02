@@ -30,7 +30,7 @@ Reference: [Iliad 19.26][ref]
 
 ---
 
-> ἡ διπλη δέ ὅτι ἐν τοῖς <persName n="urn:cite:hmt:pers.pers15">Ζηνοδοτου</persName> <q>ἐγγείνωνται</q> δια τοῦ <rs type="waw">ϊ</rs> γέγραπται δεῖ δὲ σὺν τῷ <rs type="waw">ε</rs> · ἔστι γὰρ <w>ἐγγε<add>ν</add>νήσωσιν</w> <cit> <ref type="urn">urn:cts:greekLit:tlg0012.tlg002.20.202</ref> <q>οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι <choice> <sic>αὐτός</sic> <corr>αὐτὸς</corr> </choice></q> </cit> ὅ ἐστι <q>γεννήσεις</q>.
+> ἡ διπλη δέ ὅτι ἐν τοῖς <persName n="urn:cite:hmt:pers.pers15">Ζηνοδοτου</persName> <q>ἐγγείνωνται</q> δια τοῦ <rs type="waw">ϊ</rs> γέγραπται δεῖ δὲ σὺν τῷ <rs type="waw">ε</rs> · ἔστι γὰρ <w>ἐγγε<add>ν</add>νήσωσιν</w> <q>οὐκ ἐλεαίρεις ἄνδρας ἐπῆν δεῖ γείνεαι αὐτὸς</q> ὅ ἐστι <q>γεννήσεις</q>.
 
 
 ---
